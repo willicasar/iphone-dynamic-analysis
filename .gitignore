@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Downloads (large binaries)
+downloads/DeveloperDiskImage_*.dmg
+downloads/DeveloperDiskImage_*.signature
+downloads/*.xz
+downloads/*.egg
+downloads/*.dylib
+downloads/*.ipsw
+
+# Logs
+*.log
+
+# Secrets
+.env
+*.key
